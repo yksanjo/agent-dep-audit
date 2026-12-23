@@ -1,3 +1,5 @@
+> **Moved:** this project now lives in [agent-guard](https://github.com/yksanjo/agent-guard) as [`agent_guard.dep_audit`](https://github.com/yksanjo/agent-guard/blob/main/docs/dep_audit.md), with its full history. This repo is archived.
+
 # agent-dep-audit
 
 Offline supply-chain auditor for an agent project's npm manifests.
